@@ -1,0 +1,20 @@
+name: WallpaperAI
+options:
+  bundleIdPrefix: com.wallpaperai
+  deploymentTarget:
+    iOS: "15.0"
+  xcodeVersion: "15.0"
+
+targets:
+  WallpaperAI:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: WallpaperAI
+    settings:
+      base:
+        INFOPLIST_FILE: WallpaperAI/App/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.wallpaperai.app
+        CODE_SIGN_STYLE: Automatic
+        SWIFT_VERSION: "5.9"
